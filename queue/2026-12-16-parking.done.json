@@ -4,5 +4,7 @@
   "lot_id": 54,
   "queued_at": 1796994124.2711742,
   "source": "telegram",
-  "sn_sys_id": null
+  "sn_sys_id": null,
+  "booking_id": "193707",
+  "completed_at": 1797149980.8521473
 }
